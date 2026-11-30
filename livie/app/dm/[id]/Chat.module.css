@@ -48,6 +48,7 @@
 .profile p {
     margin: 0;
     font-size: 14px;
+    color: #fefefe;
 }
 
 
@@ -98,6 +99,7 @@
     padding: 8px 14px;
     border-radius: 20px;
     font-size: 13px;
+    color: #fefefe;
     line-height: 1.5;
     overflow-wrap: anywhere;
 }
@@ -146,16 +148,16 @@
     border: none;
     outline: none;
     background: transparent;
-    color: #ffffff;
+    color: #fefefe;
     font-size: 14px;
 }
 
 .inputBox input::placeholder {
-    color: #cccccc;
+    color: #fefefe;
 }
 
 .inputBox:focus-within {
-    border-color: #ffffff;
+    border-color: #fefefe;
 }
 
 
