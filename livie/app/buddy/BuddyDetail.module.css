@@ -1,0 +1,219 @@
+.page {
+    position: relative;
+    min-height: 100dvh;
+    padding: 0 0 180px;
+    background: #1a1a1a;
+    color: #f8f8f8;
+}
+
+.header {
+    position: relative;
+    display: flex;
+    height: 78px;
+    align-items: center;
+    justify-content: center;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 30px;
+    line-height: 1;
+    font-weight: 400;
+    letter-spacing: -0.05em;
+}
+
+.header button {
+    position: absolute;
+    top: 12px;
+    left: 25px;
+    width: 35px;
+    height: 45px;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    color: #fff;
+    font: inherit;
+    font-size: 42px;
+    line-height: 35px;
+    cursor: pointer;
+}
+
+.header .deleteButton {
+    right: 22px;
+    left: auto;
+    width: 40px;
+    font-size: 35px;
+    line-height: 40px;
+}
+
+.content {
+    padding: 20px 22px 0;
+}
+
+.status {
+    display: inline-flex;
+    min-height: 36px;
+    align-items: center;
+    padding: 0 17px;
+    border-radius: 22px;
+    background: #245baa;
+    font-size: 16px;
+}
+
+.event {
+    margin: 25px 0 22px;
+    font-size: 27px;
+    line-height: 1.2;
+    font-weight: 600;
+    letter-spacing: -0.04em;
+}
+
+.eventInfo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 0 0 14px;
+    font-size: 18px;
+}
+
+.eventInfo span {
+    width: 20px;
+    font-size: 22px;
+    line-height: 1;
+}
+
+.section {
+    margin-top: 20px;
+}
+
+.section h3 {
+    margin: 0 0 20px;
+    font-size: 16px;
+    line-height: 1.25;
+    font-weight: 600;
+}
+
+.description,
+.condition {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.55;
+    white-space: pre-line;
+}
+
+.condition {
+    padding-left: 8px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.avatar {
+    display: grid;
+    width: 68px;
+    height: 68px;
+    flex: 0 0 68px;
+    place-items: center;
+    border: 1px solid #e9c5db;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #f3c5df, #7896ba 55%, #d9b4a2);
+    font-size: 38px;
+}
+
+.profile p {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.actionBar {
+    position: fixed;
+    z-index: 4;
+    bottom: 90px;
+    left: 50%;
+    display: flex;
+    width: min(calc(100% - 40px), 370px);
+    align-items: center;
+    gap: 26px;
+    transform: translateX(-50%);
+}
+
+.likeButton {
+    display: grid;
+    width: 70px;
+    height: 70px;
+    flex: 0 0 70px;
+    place-items: center;
+    border: 1px solid #aaa;
+    border-radius: 19px;
+    background: #606060;
+    color: #fff;
+    font-size: 37px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.liked {
+    color: #f04455;
+}
+
+.applyButton {
+    height: 70px;
+    flex: 1;
+    border: 0;
+    border-radius: 21px;
+    background: linear-gradient(180deg, #35aaff, #2e6fc5);
+    color: #fff;
+    font: inherit;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+.applyButton:disabled {
+    background: #4f6070;
+    color: #d2d2d2;
+}
+
+.notFound {
+    padding: 24px;
+    color: #bbb;
+}
+
+.page nav {
+    position: fixed;
+    z-index: 5;
+    bottom: 8px;
+    left: 50%;
+    width: min(80%, 330px);
+    transform: translateX(-50%);
+    margin: 0;
+}
+
+@media (max-width: 390px) {
+    .content {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .event {
+        font-size: 24px;
+    }
+
+    .eventInfo,
+    .description,
+    .condition,
+    .profile p {
+        font-size: 16px;
+    }
+
+    .section h3 {
+        font-size: 21px;
+    }
+
+    .actionBar {
+        gap: 20px;
+    }
+}
