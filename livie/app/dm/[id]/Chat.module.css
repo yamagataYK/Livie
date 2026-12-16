@@ -1,0 +1,177 @@
+.page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    padding: 24px 20px 16px;
+    background: #1A1A1A;
+}
+
+.title {
+    margin: 0 auto 20px;
+    font-size: 24px;
+    line-height: 1.25;
+    color: #ffffff;
+}
+
+
+.header {
+    border-bottom: 1px solid #444444;
+    flex-shrink: 0;
+}
+.headerTop {
+    position: relative;
+    padding: 12px 24px;
+}
+.title {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 400;
+    text-align: center;
+}
+.back {
+    position: absolute;
+    top: 50%;
+    left: 24px;
+    transform: translateY(-50%);
+    font-size: 30px;
+    line-height: 1;
+    color: #ffffff;
+    text-decoration: none;
+}
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 0 24px 12px;
+}
+
+.profile p {
+    margin: 0;
+    font-size: 14px;
+    color: #fefefe;
+}
+
+
+.profileImage {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.chatList {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    padding: 28px 24px;
+    overflow-y: auto;
+}
+
+.messageRow {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+
+.other {
+    justify-content: flex-start;
+}
+
+.mine {
+    justify-content: flex-end;
+}
+
+
+.chatIcon {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+
+.bubble {
+    max-width: 75%;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    color: #fefefe;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+
+.other .bubble {
+    background-color: #353535;
+}
+
+
+.mine .bubble {
+    background: linear-gradient(
+        180deg,
+        #53b8ff 0%,
+        #0864b8 100%
+    );
+}
+
+
+.inputArea {
+    padding: 12px 24px;
+    padding-bottom: max(
+        16px,
+        env(safe-area-inset-bottom)
+    );
+    background-color: #191919;
+    flex-shrink: 0;
+}
+
+
+.inputBox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 32px;
+    padding: 4px 12px;
+    background-color: #595959;
+    border: 1px solid #858585;
+    border-radius: 30px;
+}
+
+
+.inputBox input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #fefefe;
+    font-size: 14px;
+}
+
+.inputBox input::placeholder {
+    color: #fefefe;
+}
+
+.inputBox:focus-within {
+    border-color: #fefefe;
+}
+
+
+.sendButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.sendButton:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
