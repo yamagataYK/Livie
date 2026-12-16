@@ -1,14 +1,164 @@
 .page {
-    display: flex;
-    flex-direction: column;
+    width: 100%;
     min-height: 100dvh;
-    padding: 24px 20px 16px;
-    background: #1A1A1A;
+    background-color: #191919;
+    color: #ffffff;
+    padding-bottom: 100px;
+    box-sizing: border-box;
+}
+.title {
+    margin: 0;
+    padding: 12px 0 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 400;
+}
+.profileArea {
+    padding: 0 24px 30px;
+    border-bottom: 1px solid #454545;
+}
+.profileTop {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+.profileImage {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #555555;
+    flex-shrink: 0;
+}
+.profileInfo {
+    flex: 1;
+    min-width: 0;
+}
+.userName {
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0 0 10px;
+}
+.stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
 }
 
-.title {
-    margin: 0 auto 20px;
-    font-size: 24px;
-    line-height: 1.25;
+.stats p {
+    font-size: 12px;
+    margin: 0;
+    white-space: nowrap;
+}
+.bio {
+    margin-top: 12px;
+}
+
+.bio p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.5;
+}
+.editButton {
+    display: block;
+    margin-top: 8px;
+    padding: 3px 16px;
+    background-color: #245baa;
+    border: none;
+    border-radius: 20px;
     color: #ffffff;
+    font-size: 11px;
+    cursor: pointer;
+}
+.favoriteList {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 24px;
+}
+
+/* 登録済みの推しの写真 */
+.favoriteImage {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    border-radius: 16px;
+    object-fit: cover;
+    background-color: #555555;
+}
+.addButton {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: 1px dashed #888888;
+    border-radius: 16px;
+    color: #888888;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.addButton span {
+    font-size: 40px;
+    font-weight: 300;
+}
+.postList {
+    width: 100%;
+}
+.post {
+    padding: 24px 24px 16px;
+    border-bottom: 1px solid #454545;
+}
+.postHeader {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+.postIcon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+.postName {
+    font-size: 14px;
+    margin: 0 0 6px;
+}
+
+.postEvent {
+    font-size: 10px;
+    color: #aaaaaa;
+    margin: 0;
+}
+
+.postImage {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.postText {
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 14px 0;
+    white-space: pre-line;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.action {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
 }
