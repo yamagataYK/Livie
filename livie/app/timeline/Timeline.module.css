@@ -1,14 +1,458 @@
 .page {
+    position: relative;
     display: flex;
     flex-direction: column;
     min-height: 100dvh;
-    padding: 24px 20px 16px;
-    background: #1A1A1A;
+    padding: 0 0 84px;
+    background: #1a1a1a;
+    color: #f8f8f8;
+}
+
+.header {
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .title {
-    margin: 0 auto 20px;
-    font-size: 24px;
-    line-height: 1.25;
-    color: #ffffff;
+    margin: 0;
+    font-size: 18px;
+    line-height: 1;
+    font-weight: 400;
+    letter-spacing: -0.04em;
+}
+
+.tabs {
+    height: 35px;
+    display: flex;
+    border-bottom: 1px solid #777;
+}
+
+.tab {
+    position: relative;
+    flex: 1;
+    border: 0;
+    padding: 0 0 8px;
+    background: transparent;
+    color: #d3d3d3;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.activeTab {
+    color: #fff;
+}
+
+.activeTab::after {
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    left: 22%;
+    width: 56%;
+    height: 2px;
+    border-radius: 2px;
+    background: #fff;
+}
+
+.polls {
+    display: grid;
+    gap: 18px;
+    padding: 18px 14px 17px;
+}
+
+.pollCard {
+    height: 81px;
+    padding: 9px 12px 8px;
+    border-radius: 14px;
+    background: #252525;
+}
+
+.pollCard h2 {
+    margin: 0 0 6px;
+    font-size: 12px;
+    line-height: 1.2;
+    font-weight: 400;
+}
+
+.pollBottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.members {
+    display: flex;
+    gap: 13px;
+}
+
+.member {
+    width: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+}
+
+.memberAvatar {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #39493a;
+    font-size: 17px;
+}
+
+.loveBadge {
+    position: absolute;
+    top: -2px;
+    right: -5px;
+    font-size: 12px;
+    line-height: 1;
+}
+
+.member small {
+    font-size: 6px;
+    line-height: 1;
+    color: #ddd;
+}
+
+.voteButton {
+    display: grid;
+    place-items: center;
+    min-width: 81px;
+    height: 25px;
+    padding: 0 10px;
+    border: 0;
+    border-radius: 7px;
+    background: linear-gradient(180deg, #38a5ff, #1766c3);
+    color: #fff;
+    font: inherit;
+    font-size: 12px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.voted {
+    background: #565656;
+}
+
+.feed {
+    border-top: 1px solid #a0a0a0;
+}
+
+.post {
+    position: relative;
+    padding: 12px 14px 10px;
+    border-bottom: 1px solid #888;
+}
+
+.userRow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 42px;
+    margin: 0 12px 8px;
+}
+
+.userAvatar {
+    display: grid;
+    place-items: center;
+    flex: 0 0 39px;
+    width: 39px;
+    height: 39px;
+    border: 2px solid #f2c4df;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f7b7d8, #6d91bd 55%, #e5c1a2);
+    font-size: 22px;
+}
+
+.userInfo {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.userInfo strong {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.userInfo small {
+    overflow: hidden;
+    color: #aaa;
+    font-size: 10px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.more {
+    border: 0;
+    padding: 0 2px;
+    background: transparent;
+    color: #ccc;
+    font-size: 17px;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+.moreWrap {
+    position: relative;
+    align-self: flex-start;
+}
+
+.postMenu {
+    position: absolute;
+    z-index: 2;
+    top: 25px;
+    right: 0;
+    min-width: 128px;
+    overflow: hidden;
+    border: 1px solid #4e4e4e;
+    border-radius: 10px;
+    background: #303030;
+    box-shadow: 0 5px 18px #0008;
+}
+
+.postMenu button {
+    width: 100%;
+    border: 0;
+    padding: 11px 14px;
+    background: transparent;
+    color: #ff767d;
+    font: inherit;
+    font-size: 13px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.postImage {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.78;
+    object-fit: cover;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #f37ba1, #eea1c5 50%, #c74a79);
+}
+
+.postText {
+    margin: 10px 0 8px;
+    font-size: 13px;
+    line-height: 1.45;
+    white-space: pre-line;
+}
+
+.postActions {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+}
+
+.postActions button {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    color: #f4f4f4;
+    font: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.postActions button span {
+    font-size: 10px;
+}
+
+.postActions .liked {
+    color: #ff6f9b;
+}
+
+.createButton {
+    position: fixed;
+    z-index: 2;
+    right: max(calc((100vw - 430px) / 2 + 14px), 14px);
+    bottom: 88px;
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border: 0;
+    border-radius: 50%;
+    background: #29a9f6;
+    color: #fff;
+    font-size: 30px;
+    font-weight: 300;
+    line-height: 1;
+    text-decoration: none;
+    box-shadow: 0 3px 10px #0005;
+    cursor: pointer;
+}
+
+.page nav {
+    position: fixed;
+    z-index: 3;
+    bottom: 8px;
+    left: 50%;
+    width: min(80%, 330px);
+    transform: translateX(-50%);
+    margin: 0;
+}
+
+.commentOverlay {
+    position: fixed;
+    z-index: 10;
+    inset: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.58);
+}
+
+.commentSheet {
+    display: flex;
+    width: min(100%, 430px);
+    max-height: min(76dvh, 680px);
+    flex-direction: column;
+    border: 1px solid #555;
+    border-bottom: 0;
+    border-radius: 22px 22px 0 0;
+    padding: 18px 18px calc(22px + env(safe-area-inset-bottom));
+    background: #242424;
+    box-shadow: 0 -12px 35px #0007;
+}
+
+.commentHeader {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 38px;
+}
+
+.commentHeader h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.commentHeader button {
+    position: absolute;
+    right: max(calc((100vw - 430px) / 2 + 14px), 14px);
+    width: 36px;
+    height: 36px;
+    border: 0;
+    border-radius: 50%;
+    background: #3a3a3a;
+    color: #eee;
+    font: inherit;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.commentPostName {
+    margin: 10px 0 12px;
+    color: #aaa;
+    font-size: 12px;
+}
+
+.commentList {
+    min-height: 110px;
+    flex: 1;
+    overflow-y: auto;
+    padding: 8px 0;
+}
+
+.commentItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 0;
+}
+
+.commentAvatar {
+    display: grid;
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    place-items: center;
+    border-radius: 50%;
+    background: #555;
+    font-size: 19px;
+}
+
+.commentItem strong {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.commentItem p {
+    margin: 3px 0 0;
+    color: #eee;
+    font-size: 14px;
+    line-height: 1.45;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.noComments {
+    margin: 30px 0;
+    color: #aaa;
+    font-size: 13px;
+    text-align: center;
+}
+
+.commentForm {
+    display: flex;
+    gap: 9px;
+    padding-top: 12px;
+    border-top: 1px solid #444;
+}
+
+.commentForm input {
+    height: 42px;
+    min-width: 0;
+    flex: 1;
+    border: 1px solid #555;
+    border-radius: 22px;
+    padding: 0 15px;
+    outline: 0;
+    background: #1a1a1a;
+    color: #fff;
+    font: inherit;
+    font-size: 13px;
+}
+
+.commentForm input:focus {
+    border-color: #32aaff;
+}
+
+.commentForm button {
+    min-width: 58px;
+    border: 0;
+    border-radius: 22px;
+    padding: 0 12px;
+    background: #168de0;
+    color: #fff;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.commentForm button:disabled {
+    background: #474747;
+    color: #aaa;
+    cursor: default;
+}
+
+@media (min-width: 500px) {
+    .page {
+        min-height: 100dvh;
+    }
 }

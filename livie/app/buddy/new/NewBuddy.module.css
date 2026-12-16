@@ -1,0 +1,311 @@
+.page {
+    position: relative;
+    min-height: 100dvh;
+    padding: 0 0 100px;
+    background: #1a1a1a;
+    color: #f8f8f8;
+}
+
+.header {
+    position: relative;
+    display: flex;
+    height: 78px;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #555;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.header button {
+    position: absolute;
+    left: 24px;
+    top: 12px;
+    width: 36px;
+    height: 48px;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    color: #fff;
+    font: inherit;
+    font-size: 40px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: 18px 24px 30px;
+}
+
+.field {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 18px;
+}
+
+.field input,
+.field textarea {
+    width: 100%;
+    min-width: 0;
+    border: 1px solid #888;
+    border-radius: 9px;
+    outline: none;
+    padding: 7px 10px;
+    background: #5d5d5d;
+    color: #fff;
+    font: inherit;
+    font-size: 16px;
+}
+
+.field input {
+    height: 35px;
+}
+
+.field input:focus,
+.field textarea:focus {
+    border-color: #42adff;
+}
+
+.field input::placeholder {
+    color: #c6c6c6;
+}
+
+.splitFields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.descriptionField textarea {
+    height: 118px;
+    resize: vertical;
+}
+
+.conditions {
+    margin: 0;
+    border: 0;
+    padding: 0;
+}
+
+.conditions legend {
+    margin-bottom: 9px;
+    font-size: 18px;
+}
+
+.conditionOptions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.conditionOptions button {
+    min-height: 29px;
+    border: 1px solid #888;
+    border-radius: 9px;
+    padding: 3px 14px;
+    background: #5d5d5d;
+    color: #fff;
+    font: inherit;
+    font-size: 14px;
+    line-height: 1.2;
+    cursor: pointer;
+}
+
+.conditionOptions .conditionSelected {
+    border-color: #48b1ff;
+    background: #245baa;
+}
+
+.nextButton {
+    align-self: center;
+    width: 196px;
+    height: 60px;
+    margin-top: 12px;
+    border: 0;
+    border-radius: 34px;
+    background: linear-gradient(180deg, #35aaff, #1c5caf);
+    color: #fff;
+    font: inherit;
+    font-size: 19px;
+    cursor: pointer;
+}
+
+.nextButton:disabled {
+    opacity: 0.55;
+    cursor: default;
+}
+
+.preview {
+    padding: 29px 24px 34px;
+}
+
+.preview > h2 {
+    margin: 0 0 17px;
+    font-size: 23px;
+    line-height: 1.25;
+    font-weight: 600;
+}
+
+.eventInfo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 12px;
+    font-size: 16px;
+}
+
+.eventInfo span {
+    width: 19px;
+    font-size: 19px;
+}
+
+.previewSection {
+    margin-top: 21px;
+}
+
+.previewSection h3 {
+    margin: 0 0 15px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.previewSection > p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.5;
+    white-space: pre-line;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.profile > span {
+    display: grid;
+    width: 55px;
+    height: 55px;
+    flex: 0 0 55px;
+    place-items: center;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #f3c5df, #7896ba 55%, #d9b4a2);
+    font-size: 32px;
+}
+
+.profile p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.confirmArea {
+    margin-top: 70px;
+    text-align: center;
+}
+
+.confirmArea > p {
+    margin: 0 0 40px;
+    font-size: 15px;
+}
+
+.confirmArea > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.confirmArea button {
+    width: 42%;
+    height: 38px;
+    border: 1px solid #168ff1;
+    border-radius: 8px;
+    background: transparent;
+    color: #fff;
+    font: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.confirmArea button:first-child {
+    border: 0;
+    background: linear-gradient(180deg, #35aaff, #1c5caf);
+}
+
+.page nav {
+    position: fixed;
+    z-index: 4;
+    bottom: 8px;
+    left: 50%;
+    width: min(80%, 330px);
+    transform: translateX(-50%);
+    margin: 0;
+}
+
+.overlay {
+    position: fixed;
+    z-index: 10;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: rgba(0, 0, 0, 0.44);
+}
+
+.modal {
+    display: flex;
+    width: min(100%, 270px);
+    min-height: 220px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    padding: 24px;
+    background: #fff;
+    color: #111;
+    text-align: center;
+}
+
+.modal p {
+    margin: 0 0 25px;
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 600;
+}
+
+.modal button {
+    min-width: 78px;
+    height: 38px;
+    border: 0;
+    border-radius: 9px;
+    background: #2da7f5;
+    color: #fff;
+    font: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+@media (max-width: 390px) {
+    .form {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .field {
+        font-size: 17px;
+    }
+
+    .preview {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+}
